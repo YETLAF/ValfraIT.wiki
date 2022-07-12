@@ -1,0 +1,1 @@
+Requerimientos que se implementarán en un futuro.
