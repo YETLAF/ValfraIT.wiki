@@ -15,26 +15,43 @@ Busca la carpeta libs y selecciona el archivo Jar
 5. Una vez está el driver listo, pasamos a la parte de programación. Android obliga a hacer las operaciones de acceso a red en un hilo independiente, por tanto debemos elegir una de las formas habituales de crear un nuevo hilo.
 Se añadiría este código al método doInBackground.
 
-`private static final String url = «jdbc:mysql://{URL_SERVER}/{BASE_DATOS}»;
+private static final String url = «jdbc:mysql://{URL_SERVER}/{BASE_DATOS}»;
+
 private static final String user = «usuario»;
+
 private static final String password = «contraseña»;
+
 int count = 0;
+
 try {
+
 Class.forName(«com.mysql.jdbc.Driver»).newInstance();
+
 Connection con = DriverManager.getConnection(url, user, password);
+
 Statement st = con.createStatement();
+
 ResultSet rs = st.executeQuery(«QUERY A EJECUTAR»);
+
 while (rs.next()) {
 
 publishProgress(++count);
+
 if (isCancelled()) {
+
 break;
+
 }
+
 }
+
 catch (Exception e) {
+
 e.printStackTrace();
+
 }
-}`
+
+}
 
 
 
