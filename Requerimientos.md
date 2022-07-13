@@ -1,5 +1,3 @@
-Requerimientos:
-
 Servidores de aplicación:
 * El servidor utilizado es Tomcat y se administra mediante Xampp y la base de datos se encuentra en MongoDB.
 
