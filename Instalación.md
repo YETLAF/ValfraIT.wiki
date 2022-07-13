@@ -42,4 +42,9 @@ Debes corregir algunos errores para poder continuar, como ciertos problemas del 
 
 ### Implemetación en Producción
 
-Para correr desde Heroku deberás 
+1. Para correr desde Heroku deberás instalar el Add-on Postgress.
+![image](https://user-images.githubusercontent.com/79923249/178648247-b4b7e63e-56cc-4710-b978-7932eaaa6576.png)
+
+2. Y conectarla a la base de datos por medio del código que aparece en la documentación
+![image](https://user-images.githubusercontent.com/79923249/178648375-3f7f3d5c-ee4a-4a48-bb6f-d7ff5a6d285b.png)
+
