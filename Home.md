@@ -22,7 +22,7 @@ https://github.com/YETLAF/ValfraIT/wiki/Requerimientos
 
 ### Instalación: 
 
-[https://github.com/YETLAF/ValfraIT/wiki/Instalación
+https://github.com/YETLAF/ValfraIT/wiki/Instalaci%C3%B3n
 
 ### Configuración:
 
