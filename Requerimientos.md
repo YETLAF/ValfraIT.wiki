@@ -1,3 +1,5 @@
+Servidor y Base de Datos:
+
 * El servidor utilizado es Heroku.
 
 * La base de datos se encuentra en MySQL.
