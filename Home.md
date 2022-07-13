@@ -16,9 +16,26 @@ Esta aplicación sería desarrollada con fines académicos, alineándome a la mi
 
 ## Tabla de contenido
 
-### Requerimientos: https://github.com/YETLAF/ValfraIT/wiki/Requerimientos
-### Instalación: [https://github.com/YETLAF/ValfraIT/wiki/Instalación](https://github.com/YETLAF/ValfraIT/wiki/Instalaci%C3%B3n)
-### Configuración: https://github.com/YETLAF/ValfraIT/wiki/Configuraci%C3%B3n
-### Uso: https://github.com/YETLAF/ValfraIT/wiki/Uso
-### Contribución: https://github.com/YETLAF/ValfraIT/wiki/Contribuci%C3%B3n
-### Roadmap: https://github.com/YETLAF/ValfraIT/wiki/Roadmap
+### Requerimientos: 
+
+https://github.com/YETLAF/ValfraIT/wiki/Requerimientos
+
+### Instalación: 
+
+[https://github.com/YETLAF/ValfraIT/wiki/Instalación
+
+### Configuración:
+
+https://github.com/YETLAF/ValfraIT/wiki/Configuraci%C3%B3n
+
+### Uso: 
+
+https://github.com/YETLAF/ValfraIT/wiki/Uso
+
+### Contribución: 
+
+https://github.com/YETLAF/ValfraIT/wiki/Contribuci%C3%B3n
+
+### Roadmap: 
+
+https://github.com/YETLAF/ValfraIT/wiki/Roadmap
